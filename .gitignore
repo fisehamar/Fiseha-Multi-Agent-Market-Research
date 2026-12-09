@@ -1,0 +1,13 @@
+
+# secrets
+.env
+*.env
+credentials.json
+token.json
+# runtime noise
+logs/*
+!logs/.gitkeep
+.n8n/
+node_modules/
+outputs/
+.cache/
