@@ -1,0 +1,15 @@
+{
+  "evidence": [
+    {
+      "id": "E1",
+      "question_id": "Q3",
+      "claim": "Competitor X charges $18 per user per month on its Pro plan.",
+      "quote": "Pro $18 /user/month billed annually",
+      "source_url": "https://example.com/pricing",
+      "source_title": "X Pricing",
+      "source_tier": "primary",
+      "retrieved_at": "2026-12-09T10:00:00Z"
+    }
+  ],
+  "unanswered": ["Q9"]
+}

@@ -11,3 +11,6 @@ logs/*
 node_modules/
 outputs/
 .cache/
+# python
+.venv/
+__pycache__/

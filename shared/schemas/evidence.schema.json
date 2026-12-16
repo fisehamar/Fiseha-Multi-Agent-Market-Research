@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EvidencePack",
+  "description": "Research Agent output: every fact with its source.",
+  "type": "object",
+  "required": ["evidence", "unanswered"],
+  "properties": {
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "question_id", "claim", "quote", "source_url", "source_title", "source_tier", "retrieved_at"],
+        "properties": {
+          "id":           { "type": "string", "pattern": "^E[0-9]+$", "description": "Evidence ID, e.g. E1" },
+          "question_id":  { "type": "string", "pattern": "^Q[0-9]+$", "description": "Which brief question it answers" },
+          "claim":        { "type": "string", "description": "The fact in one sentence" },
+          "quote":        { "type": "string", "description": "Exact words copied from the page" },
+          "source_url":   { "type": "string", "format": "uri" },
+          "source_title": { "type": "string" },
+          "source_tier":  { "type": "string", "enum": ["primary", "top-tier", "other"] },
+          "retrieved_at": { "type": "string", "format": "date-time" }
+        }
+      }
+    },
+    "unanswered": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^Q[0-9]+$" },
+      "description": "Question IDs the agent could not answer"
+    }
+  }
+}
